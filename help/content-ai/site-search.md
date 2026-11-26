@@ -17,9 +17,9 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: fb7ec4db1f4d90acc88b594de4c3e4ca720be2df
-workflow-type: ht
-source-wordcount: '1458'
+source-git-commit: 35b7b1df6d1a050979dd0f79429540cb054ef32e
+workflow-type: tm+mt
+source-wordcount: '1437'
 ht-degree: 100%
 ---
 
@@ -124,9 +124,6 @@ AEM 콘텐츠 AI 검색은 방문자가 시맨틱 검색 및 생성형 검색 �
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497308)
 
->[!NOTE]
->
->생성형 검색 기능은 AI SKU를 통해 별도로 구매합니다. 이 기능을 계정에 대해 활성화하려면 Adobe 영업 담당자에게 문의하십시오.
 
 ### 사전 요구 사항 {#gensearch-prerequisites}
 
